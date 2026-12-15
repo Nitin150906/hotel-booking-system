@@ -1,0 +1,6 @@
+booking_id,guest_id,room_number,check_in,check_out,status
+B001,G001,103,20.12.2026,23.12.2026,active
+B002,G002,203,22.12.2026,27.12.2026,active
+B003,G003,101,28.12.2026,02.01.2027,active
+B004,G004,301,30.12.2026,02.01.2027,cancelled
+B005,G002,104,10.01.2027,12.01.2027,active

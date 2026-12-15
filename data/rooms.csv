@@ -1,0 +1,9 @@
+room_number,room_type,price_per_night
+101,Single,79.00
+102,Single,79.00
+103,Double,119.00
+104,Double,119.00
+201,Double,129.00
+202,Double,129.00
+203,Suite,229.00
+301,Suite,249.00
