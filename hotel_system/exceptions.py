@@ -1,10 +1,4 @@
-"""
-Custom exceptions for the hotel booking system.
 
-Every exception inherits from HotelError, so the menu in main.py can
-catch any hotel-related problem with a single ``except HotelError``,
-while still giving the user a specific, helpful message.
-"""
 
 
 class HotelError(Exception):
